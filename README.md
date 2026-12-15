@@ -2,6 +2,14 @@
 
 Aplikasi pencatat tugas kuliah berbasis Expo dan React Native dengan tampilan bertema soft pink. Data tugas tersimpan secara lokal di perangkat, sehingga tetap tersedia setelah aplikasi ditutup atau dibuka kembali.
 
+## Tampilan Aplikasi
+
+<p align="center">
+  <img src="assets/screenshots/todoapp-preview.png" alt="Tampilan aplikasi To-Do App Indah" width="390">
+</p>
+
+Aplikasi menampilkan ringkasan tugas yang belum selesai dan sudah selesai, form penambahan tugas dengan pilihan tenggat dan mata kuliah, filter mata kuliah, serta daftar tugas beserta status tenggatnya.
+
 ## Fitur
 
 - Menambah dan menghapus tugas
